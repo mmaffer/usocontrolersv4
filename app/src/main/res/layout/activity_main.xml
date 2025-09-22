@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <!-- Título principal -->
+    <TextView
+        android:id="@+id/lbltitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MI PRIMERA APLICACION"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#009688"
+        android:textColor="#FFFFFF"
+        android:padding="20dp" />
+
+    <!-- Label Usuario -->
+    <TextView
+        android:id="@+id/lblusuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="USUARIO:"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:paddingLeft="16dp"
+        android:paddingTop="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="4dp" />
+
+    <!-- Campo Usuario -->
+    <EditText
+        android:id="@+id/txtusuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese su usuario"
+        android:inputType="text"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Label Clave -->
+    <TextView
+        android:id="@+id/lblclave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CLAVE:"
+        android:textSize="14sp"
+        android:textColor="#000000"
+        android:paddingLeft="16dp"
+        android:paddingTop="8dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="4dp" />
+
+    <!-- Campo Clave -->
+    <EditText
+        android:id="@+id/txtclave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese su clave"
+        android:inputType="textPassword"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Botón OK -->
+    <Button
+        android:id="@+id/btnOk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OK"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#795548"
+        android:drawableLeft="@android:drawable/ic_dialog_info"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Toggle Button -->
+    <ToggleButton
+        android:id="@+id/tglOnOff"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textOff="SIN ACCESO"
+        android:textOn="CON ACCESO"
+        android:background="#E0E0E0"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Label Resultado -->
+    <TextView
+        android:id="@+id/lblResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RESULTADO"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#512DA8"
+        android:textColor="#FFFFFF"
+        android:padding="20dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- TextView con peso para ocupar espacio restante -->
+    <TextView
+        android:id="@+id/lblver"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:background="#FFFFFF"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp" />
+
+</LinearLayout>
